@@ -1,15 +1,29 @@
-# Code of Conduct
-
-## Our Pledge
-We pledge to make participation in this project a harassment-free experience for everyone.
-
-## Our Standards
-- Be respectful and considerate
-- Avoid demeaning or discriminatory language
-- Accept constructive criticism
-
-## Enforcement
-Violations may be reported by email to <a href="mailto:support@girlsnetwork.dev">support@girlsnetwork.dev</a>. All reports will be reviewed and investigated.
-
-## Attribution
-This Code of Conduct is adapted from the [Contributor Covenant](https://www.contributor-covenant.org/).
+Hi, my name is Carmen Winstead.
+I'm 17 years old.
+I am very similar to you
+Did I mention to you that I'm dead?
+A few years ago, a group of girls pushed me down a sewer hole to try and embarrass me.
+When I didn't come back up the police came.
+The girls said that I had fell and everyone believed them.
+The police found my body in the sewer.
+I had a broken neck and my face was torn off.
+Send this message to 15 people after you listen the whole message if you value your life!
+A boy called David received this message.
+He just laughed and deleted it.
+When he was in the shower he heard laughing...
+My laughter!
+He got really scared,
+rushed to his phone to repost this message...
+But he was too late.
+The next morning his mom entered his bedroom and all she found was a message written in his blood saying,
+"You will never have him back!"
+No one has found his body yet...
+because he is with me!...
+A girl called Charlotte received this message and she immediately sent it to 25 people
+10 more than required.
+I still watch over every second of her life to make sure that she is safe
+And to keep everyone close to her out of danger.
+Send this to 15 people in the next 5 minutes if you don't want your fate to be the same as David's.
+Your time starts...
+Now!
+The story is true you can research it on Google
